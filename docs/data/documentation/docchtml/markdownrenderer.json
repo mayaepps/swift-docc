@@ -186,16 +186,25 @@
       "anchor" : "Initializers",
       "generated" : true,
       "identifiers" : [
-        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/init(path:goal:linkProvider:renderableDirectiveParser:)"
+        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/init(path:goal:linkProvider:renderableDirectiveParser:defaultCodeListingLanguage:)"
       ],
       "title" : "Initializers"
     },
     {
-      "anchor" : "Instance-Methods",
+      "anchor" : "Instance-properties",
       "generated" : true,
       "identifiers" : [
-        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/availability(_:)",
-        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/breadcrumbs(references:currentPageNames:)",
+        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/encounteredCodeBlockLanguages"
+      ],
+      "title" : "Instance properties"
+    },
+    {
+      "anchor" : "Instance-methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/availability(_:moduleNames:)",
+        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/badge(_:)",
+        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/breadcrumbs(references:currentPageNames:isDeprecated:isBeta:)",
         "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/declaration(_:)",
         "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/discussion(_:fallbackSectionName:)",
         "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/groupedListSection(named:groups:)",
@@ -203,19 +212,26 @@
         "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/parameters(_:)",
         "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/path(to:)",
         "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/returns(_:)",
-        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/visit(_:)-431sn",
-        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/visit(_:)-6795k",
+        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/visit(_:into:)",
         "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/wordBreak(symbolName:)"
       ],
-      "title" : "Instance Methods"
+      "title" : "Instance methods"
     },
     {
-      "anchor" : "Type-Aliases",
+      "anchor" : "Type-aliases",
       "generated" : true,
       "identifiers" : [
         "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/DeclarationFragment"
       ],
-      "title" : "Type Aliases"
+      "title" : "Type aliases"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/Badge"
+      ],
+      "title" : "Enumerations"
     }
   ],
   "variants" : [
@@ -392,6 +408,88 @@
   "title" : "MarkdownRenderer.AvailabilityInfo",
   "type" : "topic",
   "url" : "\/documentation\/docchtml\/markdownrenderer\/availabilityinfo"
+},
+"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/Badge": {
+  "abstract" : [
+    {
+      "text" : "An availability state that the renderer can display as a badge.",
+      "type" : "text"
+    }
+  ],
+  "conformance" : {
+    "availabilityPrefix" : [
+      {
+        "text" : "Available when",
+        "type" : "text"
+      }
+    ],
+    "conformancePrefix" : [
+      {
+        "text" : "Conforms when",
+        "type" : "text"
+      }
+    ],
+    "constraints" : [
+      {
+        "code" : "Provider",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : " conforms to ",
+        "type" : "text"
+      },
+      {
+        "code" : "LinkProvider",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : " and ",
+        "type" : "text"
+      },
+      {
+        "code" : "Parser",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : " conforms to ",
+        "type" : "text"
+      },
+      {
+        "code" : "RenderableDirectiveParser",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : ".",
+        "type" : "text"
+      }
+    ]
+  },
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Badge"
+    }
+  ],
+  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/Badge",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Badge"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MarkdownRenderer.Badge",
+  "type" : "topic",
+  "url" : "\/documentation\/docchtml\/markdownrenderer\/badge"
 },
 "doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/DeclarationFragment": {
   "abstract" : [
@@ -718,10 +816,10 @@
   "type" : "topic",
   "url" : "\/documentation\/docchtml\/markdownrenderer\/taskgroupinfo"
 },
-"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/availability(_:)": {
+"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/availability(_:moduleNames:)": {
   "abstract" : [
     {
-      "text" : "Creates an HTML element that describes the versions that a piece of API is available for the platforms described in the given availability information.",
+      "text" : "Creates an HTML element that describes the versions that a piece of API is available for the platforms and modules described in the given availability information.",
       "type" : "text"
     }
   ],
@@ -797,6 +895,23 @@
     },
     {
       "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "moduleNames"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
       "text" : "]) -> "
     },
     {
@@ -805,14 +920,108 @@
       "text" : "HTMLNode"
     }
   ],
-  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/availability(_:)",
+  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/availability(_:moduleNames:)",
   "kind" : "symbol",
   "role" : "symbol",
-  "title" : "availability(_:)",
+  "title" : "availability(_:moduleNames:)",
   "type" : "topic",
-  "url" : "\/documentation\/docchtml\/markdownrenderer\/availability(_:)"
+  "url" : "\/documentation\/docchtml\/markdownrenderer\/availability(_:modulenames:)"
 },
-"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/breadcrumbs(references:currentPageNames:)": {
+"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/badge(_:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a small inline element that the style sheet displays as a status badge.",
+      "type" : "text"
+    }
+  ],
+  "conformance" : {
+    "availabilityPrefix" : [
+      {
+        "text" : "Available when",
+        "type" : "text"
+      }
+    ],
+    "conformancePrefix" : [
+      {
+        "text" : "Conforms when",
+        "type" : "text"
+      }
+    ],
+    "constraints" : [
+      {
+        "code" : "Provider",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : " conforms to ",
+        "type" : "text"
+      },
+      {
+        "code" : "LinkProvider",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : " and ",
+        "type" : "text"
+      },
+      {
+        "code" : "Parser",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : " conforms to ",
+        "type" : "text"
+      },
+      {
+        "code" : "RenderableDirectiveParser",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : ".",
+        "type" : "text"
+      }
+    ]
+  },
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "badge"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8DocCHTML16MarkdownRendererV5BadgeO",
+      "text" : "Badge"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8DocCHTML8HTMLNodeV",
+      "text" : "HTMLNode"
+    }
+  ],
+  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/badge(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "badge(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/docchtml\/markdownrenderer\/badge(_:)"
+},
+"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/breadcrumbs(references:currentPageNames:isDeprecated:isBeta:)": {
   "abstract" : [
     {
       "text" : "Creates an HTML element for the breadcrumbs that lead to the renderer’s current page.",
@@ -925,6 +1134,40 @@
     },
     {
       "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "isDeprecated"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "isBeta"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
       "text" : ") -> "
     },
     {
@@ -933,12 +1176,12 @@
       "text" : "HTMLNode"
     }
   ],
-  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/breadcrumbs(references:currentPageNames:)",
+  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/breadcrumbs(references:currentPageNames:isDeprecated:isBeta:)",
   "kind" : "symbol",
   "role" : "symbol",
-  "title" : "breadcrumbs(references:currentPageNames:)",
+  "title" : "breadcrumbs(references:currentPageNames:isDeprecated:isBeta:)",
   "type" : "topic",
-  "url" : "\/documentation\/docchtml\/markdownrenderer\/breadcrumbs(references:currentpagenames:)"
+  "url" : "\/documentation\/docchtml\/markdownrenderer\/breadcrumbs(references:currentpagenames:isdeprecated:isbeta:)"
 },
 "doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/declaration(_:)": {
   "abstract" : [
@@ -1173,6 +1416,56 @@
   "title" : "discussion(_:fallbackSectionName:)",
   "type" : "topic",
   "url" : "\/documentation\/docchtml\/markdownrenderer\/discussion(_:fallbacksectionname:)"
+},
+"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/encounteredCodeBlockLanguages": {
+  "abstract" : [
+    {
+      "text" : "The supported syntax highlighting languages that the renderer encountered while visiting all content.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "encounteredCodeBlockLanguages"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8DocCHTML17HighlightLanguageO",
+      "text" : "HighlightLanguage"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/encounteredCodeBlockLanguages",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "encounteredCodeBlockLanguages",
+  "type" : "topic",
+  "url" : "\/documentation\/docchtml\/markdownrenderer\/encounteredcodeblocklanguages"
 },
 "doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/groupedListSection(named:groups:)": {
   "abstract" : [
@@ -1438,7 +1731,7 @@
   "type" : "topic",
   "url" : "\/documentation\/docchtml\/markdownrenderer\/groupedsection(named:groups:)"
 },
-"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/init(path:goal:linkProvider:renderableDirectiveParser:)": {
+"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/init(path:goal:linkProvider:renderableDirectiveParser:defaultCodeListingLanguage:)": {
   "abstract" : [
 
   ],
@@ -1517,15 +1810,32 @@
     },
     {
       "kind" : "text",
-      "text" : ")"
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "defaultCodeListingLanguage"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
     }
   ],
-  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/init(path:goal:linkProvider:renderableDirectiveParser:)",
+  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/init(path:goal:linkProvider:renderableDirectiveParser:defaultCodeListingLanguage:)",
   "kind" : "symbol",
   "role" : "symbol",
-  "title" : "init(path:goal:linkProvider:renderableDirectiveParser:)",
+  "title" : "init(path:goal:linkProvider:renderableDirectiveParser:defaultCodeListingLanguage:)",
   "type" : "topic",
-  "url" : "\/documentation\/docchtml\/markdownrenderer\/init(path:goal:linkprovider:renderabledirectiveparser:)"
+  "url" : "\/documentation\/docchtml\/markdownrenderer\/init(path:goal:linkprovider:renderabledirectiveparser:defaultcodelistinglanguage:)"
 },
 "doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/parameters(_:)": {
   "abstract" : [
@@ -1800,7 +2110,7 @@
   "type" : "topic",
   "url" : "\/documentation\/docchtml\/markdownrenderer\/returns(_:)"
 },
-"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/visit(_:)-431sn": {
+"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/visit(_:into:)": {
   "abstract" : [
 
   ],
@@ -1836,82 +2146,40 @@
     },
     {
       "kind" : "text",
-      "text" : ") -> "
+      "text" : ", "
     },
     {
-      "kind" : "typeIdentifier",
-      "preciseIdentifier" : "s:8DocCHTML8HTMLNodeV",
-      "text" : "HTMLNode"
-    }
-  ],
-  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/visit(_:)-431sn",
-  "kind" : "symbol",
-  "role" : "symbol",
-  "title" : "visit(_:)",
-  "type" : "topic",
-  "url" : "\/documentation\/docchtml\/markdownrenderer\/visit(_:)-431sn"
-},
-"doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/visit(_:)-6795k": {
-  "abstract" : [
-    {
-      "text" : "Transforms a markdown heading into a",
-      "type" : "text"
+      "kind" : "externalParam",
+      "text" : "into"
     },
     {
-      "code" : "<h[1...6]>",
-      "type" : "codeVoice"
+      "kind" : "text",
+      "text" : ": "
     },
-    {
-      "text" : " HTML element whose content is wrapped in an ",
-      "type" : "text"
-    },
-    {
-      "code" : "<a>",
-      "type" : "codeVoice"
-    },
-    {
-      "text" : " HTML element that references the heading itself.",
-      "type" : "text"
-    }
-  ],
-  "fragments" : [
     {
       "kind" : "keyword",
-      "text" : "func"
+      "text" : "inout"
     },
     {
       "kind" : "text",
-      "text" : " "
-    },
-    {
-      "kind" : "identifier",
-      "text" : "visit"
-    },
-    {
-      "kind" : "text",
-      "text" : "("
-    },
-    {
-      "kind" : "typeIdentifier",
-      "preciseIdentifier" : "s:8Markdown7HeadingV",
-      "text" : "Heading"
-    },
-    {
-      "kind" : "text",
-      "text" : ") -> "
+      "text" : " ["
     },
     {
       "kind" : "typeIdentifier",
       "preciseIdentifier" : "s:8DocCHTML8HTMLNodeV",
       "text" : "HTMLNode"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
     }
   ],
-  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/visit(_:)-6795k",
+  "identifier" : "doc:\/\/DocCHTML\/documentation\/DocCHTML\/MarkdownRenderer\/visit(_:into:)",
   "kind" : "symbol",
   "role" : "symbol",
-  "title" : "visit(_:)",
+  "title" : "visit(_:into:)",
   "type" : "topic",
-  "url" : "\/documentation\/docchtml\/markdownrenderer\/visit(_:)-6795k"
+  "url" : "\/documentation\/docchtml\/markdownrenderer\/visit(_:into:)"
 },
 "doc://DocCHTML/documentation/DocCHTML/MarkdownRenderer/wordBreak(symbolName:)": {
   "abstract" : [

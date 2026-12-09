@@ -126,7 +126,7 @@
               "type" : "codeVoice"
             },
             {
-              "text" : " directive accepts an unnamed parameter containing containing the page’s title heading.",
+              "text" : " directive accepts an unnamed parameter containing the page’s title heading.",
               "type" : "text"
             }
           ],
@@ -175,7 +175,7 @@
         "doc:\/\/SwiftDocC\/documentation\/SwiftDocC\/Semantic"
       ],
       "kind" : "relationships",
-      "title" : "Inherits From",
+      "title" : "Inherits from",
       "type" : "inheritsFrom"
     },
     {
@@ -184,7 +184,7 @@
         "doc:\/\/SwiftDocC\/SQ"
       ],
       "kind" : "relationships",
-      "title" : "Conforms To",
+      "title" : "Conforms to",
       "type" : "conformsTo"
     }
   ],
@@ -217,21 +217,21 @@
   ],
   "topicSections" : [
     {
-      "anchor" : "Instance-Properties",
+      "anchor" : "Instance-properties",
       "generated" : true,
       "identifiers" : [
         "doc:\/\/SwiftDocC\/documentation\/SwiftDocC\/TitleHeading\/heading",
         "doc:\/\/SwiftDocC\/documentation\/SwiftDocC\/TitleHeading\/originalMarkup"
       ],
-      "title" : "Instance Properties"
+      "title" : "Instance properties"
     },
     {
-      "anchor" : "Type-Properties",
+      "anchor" : "Type-properties",
       "generated" : true,
       "identifiers" : [
         "doc:\/\/SwiftDocC\/documentation\/SwiftDocC\/TitleHeading\/introducedVersion"
       ],
-      "title" : "Type Properties"
+      "title" : "Type properties"
     }
   ],
   "variants" : [
@@ -746,7 +746,7 @@
 "doc://SwiftDocC/documentation/SwiftDocC/TitleHeading/heading": {
   "abstract" : [
     {
-      "text" : "An unnamed parameter containing containing the page-title’s heading text.",
+      "text" : "An unnamed parameter containing the page-title’s heading text.",
       "type" : "text"
     }
   ],

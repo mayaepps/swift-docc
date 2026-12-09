@@ -33,12 +33,12 @@
   ],
   "topicSections" : [
     {
-      "anchor" : "Extended-Types",
+      "anchor" : "Extended-types",
       "generated" : true,
       "identifiers" : [
         "doc:\/\/SwiftDocC\/documentation\/SwiftDocC\/SymbolKit\/SymbolGraph"
       ],
-      "title" : "Extended Types"
+      "title" : "Extended types"
     }
   ],
   "variants" : [
